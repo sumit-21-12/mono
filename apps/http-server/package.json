@@ -1,15 +1,15 @@
 {
-  "name": "@repo/db",
+  "name": "http-server",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "exports":{
-"./client":"./src/index.ts"
+    "build": "tsc -b",
+    "dev": "npm run build & npm run start",
+    "start": "node dist/index.js"
   },
   "devDependencies": {
+    "@repo/db": "workspace:*",
     "@repo/typescript-config": "workspace:*"
   },
   "keywords": [],
@@ -17,6 +17,7 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
-    "prisma": "^7.8.0"
+    "@types/express": "^5.0.6",
+    "express": "^5.2.1"
   }
 }
